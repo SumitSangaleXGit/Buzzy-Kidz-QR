@@ -453,6 +453,13 @@ html[data-theme="dark"] .theme-toggle .bi-moon-stars-fill { display: block; }
 /* ------------------------------------------------------------------ social */
 .section-reviews { background: var(--bg); }
 
+/* Follow us sits directly under the hero — tighten the top gap */
+#follow.section { padding-top: clamp(1.5rem, 3.5vw, 3rem); }
+
+/* address gets a bit more room to breathe now that it holds a full street address */
+.address-text { max-width: 52ch; }
+.address-text strong { font-family: var(--font-display); font-weight: 600; color: var(--ink); }
+
 .social-card {
   position: relative;
   display: flex;
